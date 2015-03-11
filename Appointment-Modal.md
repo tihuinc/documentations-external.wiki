@@ -15,7 +15,7 @@ This javascript plugin depends on jQuery, so please make sure your site has jQue
 2. Copy the following div where you'd like to place the "Book Appointment" button.
  
 ```
-   <div id="doctible-appointment"></div
+   <div id="doctible-appointment"></div>
 ```
  
 3. Refresh your page, and that's it!
