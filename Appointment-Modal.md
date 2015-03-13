@@ -6,9 +6,9 @@ This javascript plugin depends on jQuery, so please make sure your site has jQue
  
 1. Place the copy the following snippet in the HTML header after inclusion of jQuery library
 ```
-   <script type="text/javascript" src="http://pre.medbill.me/v1/doctible.js"></script>
+   <script type="text/javascript" src="https://www.doctible.com/v1/doctible.js"></script>
    <script type="text/javascript”>
-      $(function () { $('#doctible-appointment').appointmentPopup(['kathryn-fox']); });
+      $(function () { $('#doctible-appointment').appointmentPopup(['anu-raj']); });
    </script>
 ```
  
