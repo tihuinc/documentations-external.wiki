@@ -4,7 +4,7 @@ This javascript plugin depends on jQuery, so please make sure your site has jQue
  
 ### Install
  
-1. Place the copy the following snippet in the HTML header after inclusion of jQuery library
+1.  Place the copy the following snippet in the HTML header after inclusion of jQuery library
 ```
    <script type="text/javascript" src="https://www.doctible.com/v1/doctible.js"></script>
    <script type="text/javascript”>
